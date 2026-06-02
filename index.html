@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CHABACAN'S STORE</title>
+
+    <meta name="description"
+        content="Moda urbana premium. Streetwear auténtico para quienes convierten su estilo en identidad.">
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Urbanist:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================
+         HEADER
+    ==================================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>
+
+                CHABACAN'S
+
+                <span>STORE</span>
+
+            </h1>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="#home">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#collection">
+                        Nueva Colección
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#categorias">
+                        Categorías
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#products">
+                        Productos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contacto
+                    </a>
+                </li>
+
+                <li>
+
+                    <a href="#"
+                        class="cart-toggle">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span id="cart-count">
+
+                            0
+
+                        </span>
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ===================================
+         HERO
+    ==================================== -->
+
+    <section id="home"
+        class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-subtitle">
+
+                STREETWEAR PREMIUM
+
+            </span>
+
+            <h2>
+
+                ESTILO URBANO,
+
+                <span>ACTITUD ÚNICA</span>
+
+            </h2>
+
+            <p>
+
+                La moda que habla por ti.
+                Diseñada para quienes convierten
+                su estilo en identidad.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button
+                    onclick="scrollToCollection()">
+
+                    Explorar colección
+
+                </button>
+
+                <button
+                    class="secondary-btn"
+                    onclick="scrollToCategories()">
+
+                    Ver categorías
+
+                </button>
+
+            </div>
+
+            <div class="hero-features">
+
+                <span>
+
+                    <i class="fa-solid fa-fire"></i>
+
+                    Streetwear Premium
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-shirt"></i>
+
+                    Diseños Exclusivos
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    Envíos Nacionales
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+         NUEVA COLECCIÓN
+    ==================================== -->
+
+    <section id="collection"
+        class="collection">
+
+        <div class="section-header">
+
+            <span>
+
+                NEW DROP 2026
+
+            </span>
+
+            <h2>
+
+                Nueva Colección
+
+            </h2>
+
+            <p>
+
+                Descubre las piezas más recientes
+                de CHABACAN'S STORE.
+
+            </p>
+
+        </div>
+
+        <div class="carousel">
+
+            <button
+                class="carousel-btn prev">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+            <div class="carousel-track">
+
+                <img src="img/slide1.jpg"
+                    alt="Colección 1"
+                    class="active">
+
+                <img src="img/slide2.jpg"
+                    alt="Colección 2">
+
+                <img src="img/slide3.jpg"
+                    alt="Colección 3">
+
+            </div>
+
+            <button
+                class="carousel-btn next">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+        <!-- ===================================
+         CATEGORÍAS
+    ==================================== -->
+
+    <section id="categorias"
+        class="categories">
+
+        <div class="section-header">
+
+            <span>
+
+                EXPLORA NUESTRAS
+
+            </span>
+
+            <h2>
+
+                Categorías
+
+            </h2>
+
+            <p>
+
+                Encuentra la prenda perfecta
+                según tu estilo.
+
+            </p>
+
+        </div>
+
+        <div class="categories-grid">
+
+            <!-- CAMISETAS -->
+
+            <div class="category-card">
+
+                <img src="img/camiseta1.jpg"
+                    alt="Camisetas">
+
+                <div class="category-info">
+
+                    <h3>
+
+                        Camisetas
+
+                    </h3>
+
+                    <p>
+
+                        Diseños urbanos con actitud.
+
+                    </p>
+
+                    <button class="filter-btn"
+                        data-category="camisetas">
+
+                        Ver productos
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- SUDADERAS -->
+
+            <div class="category-card">
+
+                <img src="img/sudadera1.jpg"
+                    alt="Sudaderas">
+
+                <div class="category-info">
+
+                    <h3>
+
+                        Sudaderas
+
+                    </h3>
+
+                    <p>
+
+                        Comodidad premium para cada día.
+
+                    </p>
+
+                    <button class="filter-btn"
+                        data-category="sudaderas">
+
+                        Ver productos
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- GORRAS -->
+
+            <div class="category-card">
+
+                <img src="img/gorra1.jpg"
+                    alt="Gorras">
+
+                <div class="category-info">
+
+                    <h3>
+
+                        Gorras
+
+                    </h3>
+
+                    <p>
+
+                        El detalle que completa tu outfit.
+
+                    </p>
+
+                    <button class="filter-btn"
+                        data-category="gorras">
+
+                        Ver productos
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+         FILTROS
+    ==================================== -->
+
+    <section class="product-filters">
+
+        <button class="filter-button active"
+            data-category="all">
+
+            Todas
+
+        </button>
+
+        <button class="filter-button"
+            data-category="camisetas">
+
+            Camisetas
+
+        </button>
+
+        <button class="filter-button"
+            data-category="sudaderas">
+
+            Sudaderas
+
+        </button>
+
+        <button class="filter-button"
+            data-category="gorras">
+
+            Gorras
+
+        </button>
+
+    </section>
+
+    <!-- ===================================
+         PRODUCTOS
+    ==================================== -->
+
+    <section id="products"
+        class="products">
+
+        <div class="section-header">
+
+            <span>
+
+                PRODUCTOS DESTACADOS
+
+            </span>
+
+            <h2>
+
+                Catálogo Premium
+
+            </h2>
+
+            <p>
+
+                Selecciona tu próxima pieza favorita.
+
+            </p>
+
+        </div>
+
+        <div class="product-grid">
+
+            <!-- CAMISETA 1 -->
+
+            <div class="product-card"
+                data-category="camisetas"
+                data-name="Camiseta Premium"
+                data-price="180000">
+
+                <img src="img/camiseta1.jpg"
+                    alt="Camiseta Premium">
+
+                <h3>
+
+                    Camiseta Premium
+
+                </h3>
+
+                <p class="price">
+
+                    $180.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- CAMISETA 2 -->
+
+            <div class="product-card"
+                data-category="camisetas"
+                data-name="Camiseta Oversize"
+                data-price="195000">
+
+                <img src="img/camiseta2.jpg"
+                    alt="Camiseta Oversize">
+
+                <h3>
+
+                    Camiseta Vintage Premium
+
+                </h3>
+
+                <p class="price">
+
+                    $195.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- CAMISETA 3 -->
+
+            <div class="product-card"
+                data-category="camisetas"
+                data-name="Camiseta Street"
+                data-price="210000">
+
+                <img src="img/camiseta3.jpg"
+                    alt="Camiseta Street">
+
+                <h3>
+
+                    Camiseta Street Premium
+
+                </h3>
+
+                <p class="price">
+
+                    $210.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- SUDADERA 1 -->
+
+            <div class="product-card"
+                data-category="sudaderas"
+                data-name="Sudadera Urban"
+                data-price="320000">
+
+                <img src="img/sudadera1.jpg"
+                    alt="Sudadera Urban">
+
+                <h3>
+
+                    Sudadera Urban
+
+                </h3>
+
+                <p class="price">
+
+                    $320.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- SUDADERA 2 -->
+
+            <div class="product-card"
+                data-category="sudaderas"
+                data-name="Sudadera Premium"
+                data-price="340000">
+
+                <img src="img/sudadera2.jpg"
+                    alt="Sudadera Premium">
+
+                <h3>
+
+                    Sudadera Premium
+
+                </h3>
+
+                <p class="price">
+
+                    $340.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- GORRA 1 -->
+
+            <div class="product-card"
+                data-category="gorras"
+                data-name="Gorra Street"
+                data-price="120000">
+
+                <img src="img/gorra1.jpg"
+                    alt="Gorra Street">
+
+                <h3>
+
+                    Gorra Street
+
+                </h3>
+
+                <p class="price">
+
+                    $120.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- GORRA 2 -->
+
+            <div class="product-card"
+                data-category="gorras"
+                data-name="Gorra Signature"
+                data-price="135000">
+
+                <img src="img/gorra2.jpg"
+                    alt="Gorra Signature">
+
+                <h3>
+
+                    Gorra Signature
+
+                </h3>
+
+                <p class="price">
+
+                    $135.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+            <!-- GORRA 3 -->
+
+            <div class="product-card"
+                data-category="gorras"
+                data-name="Gorra Premium"
+                data-price="145000">
+
+                <img src="img/gorra3.jpg"
+                    alt="Gorra Premium">
+
+                <h3>
+
+                    Gorra Premium
+
+                </h3>
+
+                <p class="price">
+
+                    $145.000 COP
+
+                </p>
+
+                <button class="add-to-cart">
+
+                    Añadir al carrito
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ===================================
+         CARRITO
+    ==================================== -->
+
+    <div id="cart"
+        class="cart-modal hidden">
+
+        <div class="cart-header">
+
+            <h2>
+                Carrito de Compras
+            </h2>
+
+            <button id="close-cart">
+                ✕
+            </button>
+
+        </div>
+
+        <ul id="cart-items"></ul>
+
+        <div class="cart-footer">
+
+            <p>
+
+                Total:
+
+                <strong id="cart-total">
+                    $0 COP
+                </strong>
+
+            </p>
+
+            <button id="checkout-btn">
+
+                Finalizar compra
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================
+         SOBRE NOSOTROS
+    ==================================== -->
+
+    <section id="about"
+        class="about">
+
+        <div class="section-header">
+
+            <span>
+
+                NUESTRA HISTORIA
+
+            </span>
+
+            <h2>
+
+                Sobre Nosotros
+
+            </h2>
+
+        </div>
+
+        <div class="about-content">
+
+            <p>
+
+                CHABACAN'S STORE nace con el propósito de ofrecer
+                moda urbana premium que combine estilo,
+                autenticidad y personalidad.
+
+            </p>
+
+            <p>
+
+                Nuestra propuesta está inspirada en la cultura
+                streetwear contemporánea, creando prendas
+                que permiten expresar identidad y confianza.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+         CONTACTO
+    ==================================== -->
+
+    <section id="contact"
+        class="contact">
+
+        <div class="section-header">
+
+            <span>
+
+                ESTAMOS PARA TI
+
+            </span>
+
+            <h2>
+
+                Contáctanos
+
+            </h2>
+
+        </div>
+
+        <form class="contact-form">
+
+            <input type="text"
+                placeholder="Tu nombre"
+                required>
+
+            <input type="email"
+                placeholder="Tu correo"
+                required>
+
+            <textarea
+                placeholder="Escribe tu mensaje..."
+                required></textarea>
+
+            <button type="submit">
+
+                Enviar mensaje
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ===================================
+         REDES SOCIALES
+    ==================================== -->
+
+    <section class="social-section">
+
+        <div class="section-header">
+
+            <span>
+
+                NUESTRA COMUNIDAD
+
+            </span>
+
+            <h2>
+
+                Síguenos
+
+            </h2>
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="#"
+                target="_blank">
+
+                <i class="fab fa-instagram"></i>
+
+                <span>
+                    
+                </span>
+
+            </a>
+
+            <a href="#"
+                target="_blank">
+
+                <i class="fab fa-tiktok"></i>
+
+                <span>
+                    
+                </span>
+
+            </a>
+
+            <a href="#"
+                target="_blank">
+
+                <i class="fab fa-whatsapp"></i>
+
+                <span>
+                    
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+         FOOTER
+    ==================================== -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>
+
+                CHABACAN'S STORE
+
+            </h3>
+
+            <p>
+
+                Moda urbana premium para quienes convierten
+                su estilo en identidad.
+
+            </p>
+
+            <span class="footer-slogan">
+
+                  Viste con estilo, vive sin reglas  
+
+            </span>
+
+            <p class="copyright">
+
+                © 2026 CHABACAN'S STORE.
+                Todos los derechos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ===================================
+         SCRIPT
+    ==================================== -->
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>  
